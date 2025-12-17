@@ -1,0 +1,9 @@
+spacy>=3.7.0
+openai-whisper>=20231117
+gtts>=2.5.0
+pygame>=2.5.2
+sentence-transformers>=2.2.2
+torch>=2.0.0
+sounddevice>=0.4.6
+scipy>=1.11.0
+numpy>=1.24.0
